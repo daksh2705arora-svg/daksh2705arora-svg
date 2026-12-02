@@ -4,7 +4,7 @@
 
 - B.Tech CSE student at K.R. Mangalam University, Gurugram (2024–2028)
 - Currently learning Python, Linux shell scripting, and Git/GitHub
-- Interested in: [AI/ML, deep learning, and building practical intelligent applications]
+- Interested in: AI/ML, deep learning, and building practical intelligent applications
 
 ## Technical Skills
 

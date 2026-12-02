@@ -26,4 +26,4 @@
 ## Connect With Me
 
 - LinkedIn: [https://www.linkedin.com/in/daksh-arora-b03193431]
-- Email: []
+- Email: [daksh2705arora@gmail.com]
